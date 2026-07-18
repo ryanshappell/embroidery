@@ -1,0 +1,9 @@
+# FreeCAD autosaves / temp
+*.FCStd1
+*.FCStd2
+*.autosave
+*.bak
+*.tmp
+
+# FreeCAD project backups (common in some setups)
+*~
