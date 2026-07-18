@@ -1,6 +1,7 @@
 # FreeCAD autosaves / temp
 *.FCStd1
 *.FCStd2
+*.FCBak
 *.autosave
 *.bak
 *.tmp
